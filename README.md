@@ -31,7 +31,7 @@ LuzFija.es es un proyecto `source-available`: el código está publicado para tr
 
 Las versiones anteriores del repositorio pudieron publicarse bajo otros términos. Esta licencia aplica desde la versión que introduce este cambio en adelante, sin revocar permisos concedidos válidamente para versiones previas.
 
-## Estado Actual (2026-12-10)
+## Estado Actual (2026-12-17)
 
 - 39 paginas HTML publicas:
   - 11 en raiz.
@@ -39,9 +39,9 @@ Las versiones anteriores del repositorio pudieron publicarse bajo otros término
   - 26 en `guias/` (indice + 25 guias).
   - 1 en otras rutas de compatibilidad.
 - 45 modulos JavaScript en `js/` (incluye `js/bv/`).
-- 40.532 lineas JS aproximadas.
+- 40.752 lineas JS aproximadas.
 - 122 tarifas en `tarifas.json`.
-- Suite de tests Vitest con 160 archivos y 3163 casos.
+- Suite de tests Vitest con 161 archivos y 3193 casos.
 
 ## Que Incluye La Web (Inventario Completo)
 
@@ -60,7 +60,7 @@ Las versiones anteriores del repositorio pudieron publicarse bajo otros término
 - Extrae datos de factura PDF (texto + QR + OCR opcional).
 - Importa consumos desde CSV/XLSX (incluye clasificacion P1/P2/P3 y soporte formatos distribuidoras).
 - Importacion opcional directa desde la cuenta de Datadis del usuario (navegador -> datadis.es, sin servidor propio): hasta un ano en la home y los 12 ultimos meses completos con excedentes en el simulador solar. Ver `CAPACIDADES-WEB.md` 3.4b.
-- Modal de aplicacion CSV con opcion de aplicar solo consumos o consumos+excedentes.
+- Vista previa CSV/XLSX con selector Desde/Hasta para elegir meses del archivo y aplicar solo consumos o consumos con excedentes.
 - Opcion de comparar PVPC usando precios horarios del periodo importado.
 - Tabla con filtros, ordenacion por columnas, top 5 visual y modal de desglose.
 - Menu de opciones:
@@ -91,7 +91,7 @@ Las versiones anteriores del repositorio pudieron publicarse bajo otros término
 
 - Simulacion mes a mes con datos reales de autoconsumo.
 - Modo hibrido:
-- importas CSV/XLSX,
+- importas CSV/XLSX y puedes elegir un tramo de meses del archivo,
 - se auto-rellena tabla manual mensual,
 - puedes editar y simular escenarios.
 - Ranking del periodo simulado:
@@ -299,7 +299,7 @@ El sitio se publica en GitHub Pages en modo workflow desde `.github/workflows/te
 3. `deploy_pages` publica el artefacto con un grupo de concurrencia serializado (`cancel-in-progress: false`): los despliegues no se pisan y, con varios push seguidos, solo queda en cola el ultimo.
 4. Si el audit de produccion, lint o tests fallan, no se publica nada: produccion conserva la version anterior.
 
-El workflow `pvpc.yml` (diario a las 21:01 UTC, 22:01 CET / 23:01 CEST en Madrid; GitHub puede retrasarlo varias horas) actualiza `data/pvpc/`, `data/surplus/` y `data/ssaa/`; antes de publicar verifica frescura e integridad temporal con `scripts/check_data_freshness.py` (incluido su self-test). Para PVPC/excedentes, cualquier dia anterior al dia local vigente en la zona horaria del fichero debe estar completo (23/24/25 puntos por DST), no puede faltar ningun dia intermedio y el dia local vigente/futuros ya publicados pueden estar parciales sin saltos, duplicados ni timestamps de otro dia local. Si los datos quedan rancios, incompletos o ilegibles, `pvpc.yml` falla antes del commit. Si hay cambios validos, los commitea y dispara `tests.yml` para publicarlos.
+El workflow `pvpc.yml` (diario a las 21:37 UTC, 22:37 CET / 23:37 CEST en Madrid; GitHub puede retrasarlo varias horas) actualiza `data/pvpc/`, `data/surplus/` y `data/ssaa/`; antes de publicar verifica frescura e integridad temporal con `scripts/check_data_freshness.py` (incluido su self-test). Para PVPC/excedentes, cualquier dia anterior al dia local vigente en la zona horaria del fichero debe estar completo (23/24/25 puntos por DST), no puede faltar ningun dia intermedio y el dia local vigente/futuros ya publicados pueden estar parciales sin saltos, duplicados ni timestamps de otro dia local. Si los datos quedan rancios, incompletos o ilegibles, `pvpc.yml` falla antes del commit. Si hay cambios validos, los commitea y dispara `tests.yml` para publicarlos.
 
 El workflow `cnmc-commercializers.yml` consulta cada dia el censo publico de la CNMC y funciona
 como espejo: replica lo que sirva la CNMC —altas, bajas, renombrados, contactos y metadatos— sin
