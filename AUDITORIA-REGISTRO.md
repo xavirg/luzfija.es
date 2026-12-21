@@ -2764,7 +2764,10 @@ Fronteras revisadas:
 - Los escenarios `?bv=`, `localStorage` y campos manuales terminan en inputs o valores normalizados;
   no llevan strings libres a una plantilla HTML.
 - El censo CNMC se descarga antes de publicar, acepta solo webs HTTP(S) y el runtime las abre con
-  `noopener noreferrer`. Las URLs comerciales usan la validacion canonica, que rechaza esquemas
+  `noopener nofollow`. Decision del promotor (21/12/2026) para todo enlace externo: sin
+  `noreferrer`, para que el destino vea que se llega desde luzfija.es (el navegador manda solo el
+  origen, no la ruta ni los parametros), y con `nofollow` salvo en las paginas del proyecto (foro,
+  GitHub, grupo de Facebook e hilo propio de ForoCoches). Las URLs comerciales usan la validacion canonica, que rechaza esquemas
   peligrosos, controles y barras invertidas antes de admitir rutas relativas.
 
 Validacion ejecutada con Node 22: `tests/utils.test.js`, `tests/security.test.js`,

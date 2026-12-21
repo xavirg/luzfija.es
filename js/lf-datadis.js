@@ -2052,7 +2052,7 @@
           ${baja && !fechasBaja ? '<p>La baja queda fuera del histórico que Datadis permite solicitar desde el comparador.</p>' : ''}
           ${recuperarCsv ? `<p>Puedes descargar la curva horaria en CSV desde tu distribuidora e importarla aquí.</p>
           <div class="lf-dd-actions">
-            ${portal ? `<a class="btn" href="${portal[1]}" target="_blank" rel="noopener noreferrer" aria-label="Abrir el área de ${portal[0]} (en otra pestaña)">Abrir el área de ${portal[0]}</a>`
+            ${portal ? `<a class="btn" href="${portal[1]}" target="_blank" rel="noopener nofollow" aria-label="Abrir el área de ${portal[0]} (en otra pestaña)">Abrir el área de ${portal[0]}</a>`
             : '<a class="btn" href="/guias/como-ver-tu-consumo-horario-real-el-del-contador-no-el-estimado.html" target="_blank" rel="noopener" aria-label="Cómo descargar la curva horaria (en otra pestaña)">Cómo descargar la curva horaria</a>'}
             ${inputCsv ? '<button id="lfDdCargarCsv" class="btn" type="button">Cargar mi CSV</button>' : ''}
           </div>` : ''}
@@ -2075,7 +2075,7 @@
         </div>` : ''}
         ${aviso ? `<div id="lfDdAviso" class="lf-dd-box lf-dd-warn" role="status" tabindex="-1">${esc(aviso)}</div>` : ''}
         ${agotado && !bloqueado ? `<div class="lf-dd-box">
-          Cuando hayas comprobado tu contraseña entrando en <a href="https://datadis.es" target="_blank" rel="noopener noreferrer">datadis.es</a>, puedes volver a intentarlo aquí.
+          Cuando hayas comprobado tu contraseña entrando en <a href="https://datadis.es" target="_blank" rel="noopener nofollow">datadis.es</a>, puedes volver a intentarlo aquí.
           <div class="lf-dd-actions"><button id="lfDdReintentar" class="btn" type="button"><span>Ya he entrado bien en datadis.es</span></button></div>
         </div>` : ''}
         <div class="lf-dd-box">
@@ -2087,7 +2087,7 @@
           </ul>
         </div>
         <div class="lf-dd-box lf-dd-warn">
-          ⚠️ Datadis <strong>bloquea tu cuenta tras 3 intentos fallidos</strong> (también cuentan los que falles en su web o en otro dispositivo). Por eso aquí solo te dejamos dos, como precaución: no podemos saber si ya has fallado en otro sitio. ¿Entras en Datadis con Cl@ve? Necesitas una contraseña propia: puedes crearla en <a href="https://datadis.es" target="_blank" rel="noopener noreferrer">datadis.es</a>.
+          ⚠️ Datadis <strong>bloquea tu cuenta tras 3 intentos fallidos</strong> (también cuentan los que falles en su web o en otro dispositivo). Por eso aquí solo te dejamos dos, como precaución: no podemos saber si ya has fallado en otro sitio. ¿Entras en Datadis con Cl@ve? Necesitas una contraseña propia: puedes crearla en <a href="https://datadis.es" target="_blank" rel="noopener nofollow">datadis.es</a>.
         </div>
         <form id="lfDdForm" class="lf-dd-form" autocomplete="on" novalidate>
           <div class="group">

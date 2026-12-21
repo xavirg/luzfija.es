@@ -1581,7 +1581,7 @@
             const website = document.createElement('a');
             website.href = info.comercializadora.website;
             website.target = '_blank';
-            website.rel = 'noopener noreferrer';
+            website.rel = 'noopener nofollow'; // sin noreferrer: la comercializadora ve de donde se llega
             website.textContent = 'Web oficial';
             contact.appendChild(website);
           }

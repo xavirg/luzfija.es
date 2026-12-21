@@ -203,6 +203,18 @@ describe('SEO date policy', () => {
 
   // 21/11/2026: el emoji de un titulo con texto en degradado salia como silueta morada y se
   // envolvio en un span de presentacion. Envolverlo no es una revision editorial.
+  it('ignora noreferrer y nofollow en un enlace, pero no otro rel, destino o texto', () => {
+    const antes = '<p><a href="https://www.boe.es/x" target="_blank" rel="noopener noreferrer">BOE</a></p>';
+    const dirty = (despues) => isSignificantlyDirty({ status: ' M x.html', committedContent: antes, currentContent: despues });
+    expect(dirty(antes.replace(' noreferrer', ''))).toBe(false);
+    expect(dirty(antes.replace('noreferrer', 'nofollow'))).toBe(false);
+    expect(dirty(antes.replace('noreferrer', 'sponsored'))).toBe(true);
+    const sinRel = antes.replace(' rel="noopener noreferrer"', '');
+    expect(isSignificantlyDirty({ status: ' M x.html', committedContent: sinRel, currentContent: sinRel.replace('<a ', '<a rel="nofollow" ') })).toBe(false);
+    expect(dirty(antes.replace(' noreferrer', '').replace('/x', '/y'))).toBe(true);
+    expect(dirty(antes.replace(' noreferrer', '').replace('BOE<', 'BOE nuevo<'))).toBe(true);
+  });
+
   it('ignora el envoltorio lf-emoji, pero no un cambio del emoji ni del texto', () => {
     const committed = '<h1>📚 Guías sobre Tarifas de Luz</h1>\n<p>Texto.</p>';
     const envuelto = '<h1><span class="lf-emoji" aria-hidden="true">📚</span> Guías sobre Tarifas de Luz</h1>\n<p>Texto.</p>';

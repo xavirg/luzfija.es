@@ -52,18 +52,18 @@
        especulativo y cada recurso del head se pediria en serie. frame-guard se
        adelanta porque se descarga igualmente dentro de un iframe ajeno; el resto
        va detras de frame-guard para no descargarlo alli. Ver ARRANQUE-CARGA.md 4.8. -->
-  <link rel="preload" href="/js/frame-guard.js?v=20261221-135639" as="script">
-  <script src="/js/error-bootstrap.js?v=20261221-135639"></script>
-  <script src="/js/frame-guard.js?v=20261221-135639"></script>
-  <link rel="preload" href="/js/config.js?v=20261221-135639" as="script">
-  <link rel="preload" href="/js/theme.js?v=20261221-135639" as="script">
-  <link rel="preload" href="/styles.css?v=20261221-135639" as="style">
-  <link rel="preload" href="/pro.css?v=20261221-135639" as="style">
-  <link rel="preload" href="/desglose-factura.css?v=20261221-135639" as="style">
-  <link rel="preload" href="/fonts.css?v=20261221-135639" as="style">
+  <link rel="preload" href="/js/frame-guard.js?v=20261221-140705" as="script">
+  <script src="/js/error-bootstrap.js?v=20261221-140705"></script>
+  <script src="/js/frame-guard.js?v=20261221-140705"></script>
+  <link rel="preload" href="/js/config.js?v=20261221-140705" as="script">
+  <link rel="preload" href="/js/theme.js?v=20261221-140705" as="script">
+  <link rel="preload" href="/styles.css?v=20261221-140705" as="style">
+  <link rel="preload" href="/pro.css?v=20261221-140705" as="style">
+  <link rel="preload" href="/desglose-factura.css?v=20261221-140705" as="style">
+  <link rel="preload" href="/fonts.css?v=20261221-140705" as="style">
   <link rel="preload" href="/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="/js/config.js?v=20261221-135639"></script>
+  <script src="/js/config.js?v=20261221-140705"></script>
 
   <meta property="og:title" content="Comparador de Tarifas de Luz sin Registro ni Comisiones">
   <meta property="og:description" content="Compara precios de luz de las principales compañías, PVPC y autoconsumo sin anuncios, sin registro y sin comisiones. Usa tu factura PDF o consumo horario.">
@@ -274,16 +274,16 @@
   }
   </script>
 
-  <script src="/js/theme.js?v=20261221-135639"></script>
+  <script src="/js/theme.js?v=20261221-140705"></script>
 
-    <link rel="stylesheet" href="/styles.css?v=20261221-135639">
-    <link rel="stylesheet" href="/pro.css?v=20261221-135639">
+    <link rel="stylesheet" href="/styles.css?v=20261221-140705">
+    <link rel="stylesheet" href="/pro.css?v=20261221-140705">
   <!-- CSS del desglose (solo se usa al abrir el modal) -->
-  <link rel="stylesheet" href="/desglose-factura.css?v=20261221-135639" media="all">
+  <link rel="stylesheet" href="/desglose-factura.css?v=20261221-140705" media="all">
 
 
   <!-- PDF.js se carga dinámicamente cuando el usuario sube una factura (ver factura.js) -->
-  <link rel="stylesheet" href="/fonts.css?v=20261221-135639">
+  <link rel="stylesheet" href="/fonts.css?v=20261221-140705">
 
     <meta name="theme-color" content="#8B5CF6">
 </head>
@@ -357,13 +357,13 @@
           <a href="/guias.html" class="btn btn-feature" aria-label="Ver guías sobre tarifas eléctricas">
             <span>📚</span><span class="btn-text">Guías</span>
           </a>
-          <a href="https://foro.luzfija.es" target="_blank" rel="noopener noreferrer" class="btn btn-feature lf-foro-barra" aria-label="Ir al foro de LuzFija (se abre en otra pestaña)">
+          <a href="https://foro.luzfija.es" target="_blank" rel="noopener" class="btn btn-feature lf-foro-barra" aria-label="Ir al foro de LuzFija (se abre en otra pestaña)">
             <span>💬</span><span class="btn-text">Foro</span>
           </a>
         </div>
         
         <div class="actions-right">
-          <a href="https://foro.luzfija.es" target="_blank" rel="noopener noreferrer" class="btn lf-foro-cabecera" title="Foro LuzFija" aria-label="Ir al foro de LuzFija (se abre en otra pestaña)">💬</a>
+          <a href="https://foro.luzfija.es" target="_blank" rel="noopener" class="btn lf-foro-cabecera" title="Foro LuzFija" aria-label="Ir al foro de LuzFija (se abre en otra pestaña)">💬</a>
           <button class="btn" id="btnTheme" type="button" title="Cambiar tema" aria-label="Cambiar tema">🌓</button>
           <div class="menu" id="menuRoot">
             <button class="btn" id="btnMenu" type="button" aria-haspopup="menu" aria-controls="menuPanel" aria-expanded="false" title="Opciones" aria-label="Abrir menú de opciones">⚙️</button>
@@ -373,11 +373,11 @@
                             <span class="mi-left">🔗 Compartir configuración</span>              <span class="mi-right">URL</span>
             </button>
             <a class="menuItem u-no-underline" role="menuitem" href="/como-funciona-luzfija.html">🧭 Cómo funciona</a>
-            <a class="menuItem u-no-underline" href="https://foro.luzfija.es" target="_blank" rel="noopener noreferrer" role="menuitem">
+            <a class="menuItem u-no-underline" href="https://foro.luzfija.es" target="_blank" rel="noopener" role="menuitem">
               <span class="mi-left">💬 Foro LuzFija</span>
               <span class="mi-right">guía</span>
             </a>
-            <a class="menuItem u-no-underline" href="https://www.facebook.com/groups/luzfija" target="_blank" rel="noopener noreferrer" role="menuitem">
+            <a class="menuItem u-no-underline" href="https://www.facebook.com/groups/luzfija" target="_blank" rel="noopener" role="menuitem">
               <span class="mi-left">👥 Comunidad Facebook</span>
               <span class="mi-right">grupo</span>
             </a>
@@ -821,17 +821,17 @@
               👥 Comunidad
             </div>
             <div>
-              <a href="https://foro.luzfija.es" target="_blank" rel="noopener noreferrer" class="contact-link u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
+              <a href="https://foro.luzfija.es" target="_blank" rel="noopener" class="contact-link u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
                 Foro LuzFija
               </a>
             </div>
             <div style="margin-top:2px;">
-              <a href="https://www.facebook.com/groups/luzfija" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-fb u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
+              <a href="https://www.facebook.com/groups/luzfija" target="_blank" rel="noopener" class="contact-link contact-link-fb u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
                 Grupo de Facebook
               </a>
             </div>
             <div style="margin-top:2px;">
-              <a href="https://forocoches.com/foro/showthread.php?t=10858650" target="_blank" rel="noopener noreferrer" class="contact-link u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
+              <a href="https://forocoches.com/foro/showthread.php?t=10858650" target="_blank" rel="noopener" class="contact-link u-fw-900 u-text-13" style="display:inline-block; padding:5px 0; text-decoration:underline;">
                 Hilo en ForoCoches
               </a>
             </div>
@@ -851,7 +851,7 @@
           <p>PVPC: <span data-esios-source="pvpc">Fecha no disponible</span></p>
           <p>Excedentes: <span data-esios-source="surplus">Fecha no disponible</span></p>
           <p>Servicios de ajuste: <span data-esios-source="ssaa">Fecha no disponible</span></p>
-          <a href="https://www.esios.ree.es/es/aviso-legal-y-politica-de-privacidad" class="u-link-accent">Condiciones de uso de ESIOS</a>
+          <a href="https://www.esios.ree.es/es/aviso-legal-y-politica-de-privacidad" rel="nofollow" class="u-link-accent">Condiciones de uso de ESIOS</a>
         </details>
 
         <div style="margin-top:18px; padding-top:14px; border-top:1px solid var(--border);">
@@ -859,7 +859,7 @@
 	            <p class="u-mt-10 u-text-10 u-opacity-65 u-leading-15">
               Analítica sin cookies (GoatCounter) · <a href="/privacidad.html" class="u-link-accent">Política de privacidad</a> · <a href="/aviso-legal.html" class="u-link-accent">Aviso legal</a>
             </p>
-            <div class="footer-credits">Desarrollado por <a href="https://github.com/almax-es" target="_blank" rel="noopener noreferrer" style="color:inherit; text-decoration:none; font-weight:600;">aLMaX</a></div>
+            <div class="footer-credits">Desarrollado por <a href="https://github.com/almax-es" target="_blank" rel="noopener" style="color:inherit; text-decoration:none; font-weight:600;">aLMaX</a></div>
           </div>
         </div>
       </div>
@@ -1043,44 +1043,44 @@
 
     <!-- LuzFija Modular Architecture -->
     <!-- Tracking primero para capturar errores de scripts posteriores -->
-    <script src="/js/tracking.js?v=20261221-135639" defer></script>
+    <script src="/js/tracking.js?v=20261221-140705" defer></script>
 
     <!-- 1. Módulos base (orden importante) -->
-    <script src="js/lf-config.js?v=20261221-135639" defer></script>
-    <script src="js/lf-utils.js?v=20261221-135639" defer></script>
-    <script src="js/lf-ssaa.js?v=20261221-135639" defer></script>
-    <script src="js/lf-csv-utils.js?v=20261221-135639" defer></script>
-    <script src="js/lf-csv-report.js?v=20261221-135639" defer></script>
-    <script src="js/lf-state.js?v=20261221-135639" defer></script>
-    <script src="js/lf-ui.js?v=20261221-135639" defer></script>
-    <script src="js/lf-tooltips.js?v=20261221-135639" defer></script>
-    <script src="js/lf-cache.js?v=20261221-135639" defer></script>
-    <script src="js/lf-inputs.js?v=20261221-135639" defer></script>
-    <script src="js/lf-calc.js?v=20261221-135639" defer></script>
-    <script src="js/lf-render.js?v=20261221-135639" defer></script>
-    <script src="js/lf-csv-import.js?v=20261221-135639" defer></script>
-    <script src="js/lf-datadis.js?v=20261221-135639" defer></script>
-    <script src="js/lf-tarifa-custom.js?v=20261221-135639" defer></script>
+    <script src="js/lf-config.js?v=20261221-140705" defer></script>
+    <script src="js/lf-utils.js?v=20261221-140705" defer></script>
+    <script src="js/lf-ssaa.js?v=20261221-140705" defer></script>
+    <script src="js/lf-csv-utils.js?v=20261221-140705" defer></script>
+    <script src="js/lf-csv-report.js?v=20261221-140705" defer></script>
+    <script src="js/lf-state.js?v=20261221-140705" defer></script>
+    <script src="js/lf-ui.js?v=20261221-140705" defer></script>
+    <script src="js/lf-tooltips.js?v=20261221-140705" defer></script>
+    <script src="js/lf-cache.js?v=20261221-140705" defer></script>
+    <script src="js/lf-inputs.js?v=20261221-140705" defer></script>
+    <script src="js/lf-calc.js?v=20261221-140705" defer></script>
+    <script src="js/lf-render.js?v=20261221-140705" defer></script>
+    <script src="js/lf-csv-import.js?v=20261221-140705" defer></script>
+    <script src="js/lf-datadis.js?v=20261221-140705" defer></script>
+    <script src="js/lf-tarifa-custom.js?v=20261221-140705" defer></script>
     
     <!-- 2. Módulos externos -->
-    <script src="js/pvpc.js?v=20261221-135639" defer></script>
-    <script src="js/factura-parsers.js?v=20261221-135639" defer></script>
-    <script src="js/factura.js?v=20261221-135639" defer></script>
+    <script src="js/pvpc.js?v=20261221-140705" defer></script>
+    <script src="js/factura-parsers.js?v=20261221-140705" defer></script>
+    <script src="js/factura.js?v=20261221-140705" defer></script>
     <!-- 2b. Sistema de desglose de factura -->
-    <script src="js/desglose-calculo.js?v=20261221-135639" defer></script>
-    <script src="js/desglose-render.js?v=20261221-135639" defer></script>
-    <script src="js/desglose-factura.js?v=20261221-135639" defer></script>
-    <script src="js/desglose-integration.js?v=20261221-135639" defer></script>
+    <script src="js/desglose-calculo.js?v=20261221-140705" defer></script>
+    <script src="js/desglose-render.js?v=20261221-140705" defer></script>
+    <script src="js/desglose-factura.js?v=20261221-140705" defer></script>
+    <script src="js/desglose-integration.js?v=20261221-140705" defer></script>
 
     <!-- 3. Coordinador principal -->
     <!-- XLSX se carga bajo demanda cuando se necesita -->
-    <script src="js/lf-sw-update.js?v=20261221-135639" defer></script>
-    <script src="js/lf-app.js?v=20261221-135639" defer></script>
+    <script src="js/lf-sw-update.js?v=20261221-140705" defer></script>
+    <script src="js/lf-app.js?v=20261221-140705" defer></script>
 
 
-    <script src="js/index-extra.js?v=20261221-135639" defer></script>
-    <script src="js/aecc-banner.js?v=20261221-135639" defer></script>
-    <script src="js/lf-esios-updates.js?v=20261221-135639" defer></script>
+    <script src="js/index-extra.js?v=20261221-140705" defer></script>
+    <script src="js/aecc-banner.js?v=20261221-140705" defer></script>
+    <script src="js/lf-esios-updates.js?v=20261221-140705" defer></script>
 
   <!-- Modal PVPC -->
   <div class="modal-overlay is-hidden" id="modalPVPCInfo" role="dialog" aria-modal="true" aria-label="Precios PVPC por hora" aria-hidden="true" tabindex="-1">

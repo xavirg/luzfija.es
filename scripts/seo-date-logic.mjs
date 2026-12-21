@@ -151,6 +151,11 @@ export function maskVolatileSeoChanges(text) {
     // (21/11/2026): sin el, el relleno transparente pintaba el emoji como una silueta morada.
     // Solo se quita la etiqueta exacta; el emoji queda, asi que cambiarlo sigue contando.
     .replace(/<span class="lf-emoji" aria-hidden="true">([^<]*)<\/span>/g, '$1')
+    // Tokens noreferrer y nofollow de rel (21/12/2026): deciden si el destino sabe que se llega
+    // desde aqui y si se le pasa senal SEO; no cambian lo que se lee. Ajustarlos en 19 paginas
+    // las habria fechado todas como actualizadas. El href y el texto del enlace siguen contando.
+    .replace(/(\srel="noopener)(?: (?:noreferrer|nofollow))+"/g, '$1"')
+    .replace(/\srel="nofollow"/g, '')
     .replace(/<(\/?)h[1-6](?=[\s>])/g, '<$1hX')
     .trim();
 }

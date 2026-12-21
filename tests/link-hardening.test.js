@@ -76,6 +76,39 @@ describe('External link hardening', () => {
     expect(issues, issues.join('\n')).toEqual([]);
   });
 
+  it('los enlaces a otras webs muestran el origen y no pasan PageRank; los propios si lo pasan', () => {
+    // Decision del promotor (21/12/2026): comercializadoras, organismos y foro deben ver el origen.
+    // Sin noreferrer el navegador manda solo https://luzfija.es/, nunca la ruta ni los parametros.
+    // nofollow a toda web ajena, tambien fuentes oficiales; no entre las paginas del proyecto.
+    const PROPIA = /^https:\/\/(?:(?:www\.|foro\.)?luzfija\.es(?:[/?#]|$)|github\.com\/almax-es(?:[/?#]|$)|www\.facebook\.com\/groups\/luzfija(?:[/?#]|$)|forocoches\.com\/foro\/showthread\.php\?t=10858650(?:$|&))/;
+    const root = path.resolve(__dirname, '..');
+    const files = walkFiles(root, ['.html', '.js']).filter((file) => {
+      const relPath = path.relative(root, file).replace(/\\/g, '/');
+      return relPath.endsWith('.html') || relPath.startsWith('js/');
+    });
+    const issues = [];
+    let externos = 0;
+    for (const file of files) {
+      const content = fs.readFileSync(file, 'utf8');
+      const relPath = path.relative(root, file).replace(/\\/g, '/');
+      if (/<meta\b[^>]*name=["']referrer["']/i.test(content)) issues.push(`${relPath} meta referrer`);
+      for (const match of content.matchAll(/<a\b[^>]*>/gi)) {
+        if (!/^(?:https?:\/\/|\$\{)/i.test(getAttr(match[0], 'href'))) continue;
+        externos++;
+        const tokens = relTokens(match[0]);
+        const donde = `${relPath}:${lineFor(content, match.index)}`;
+        if (tokens.has('noreferrer')) issues.push(`${donde} noreferrer`);
+        const propia = PROPIA.test(getAttr(match[0], 'href'));
+        if (tokens.has('nofollow') === propia) issues.push(`${donde} ${propia ? 'sobra' : 'falta'} nofollow`);
+      }
+    }
+    // El enlace "Web oficial" de la factura se crea por DOM, no como etiqueta.
+    const factura = fs.readFileSync(path.join(root, 'js/factura.js'), 'utf8');
+    expect(factura).toContain("website.rel = 'noopener nofollow';");
+    expect(externos).toBeGreaterThan(50);
+    expect(issues, issues.join('\n')).toEqual([]);
+  });
+
   it('transactional tariff links send origin referrer without passing SEO signals', () => {
     const root = path.resolve(__dirname, '..');
     const files = [
