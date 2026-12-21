@@ -1131,6 +1131,27 @@
       "requiereFV": false
     },
     {
+      "nombre": "Bassols Hogar Solar 24 horas",
+      "cPunta": 0.182,
+      "cLlano": 0.182,
+      "cValle": 0.182,
+      "p1": 0.127,
+      "p2": 0.127,
+      "web": "https://bassolsenergia.com/es/monedero-solar/",
+      "tipo": "1P",
+      "incluyeServiciosAjuste": true,
+      "incluyeFinanciacionBonoSocial": false,
+      "fv": {
+        "exc": 0.064,
+        "tipo": "SIMPLE + BV",
+        "tope": "ENERGIA",
+        "bv": true,
+        "reglaBV": "BV MES ANTERIOR",
+        "precioBV": 0.0
+      },
+      "requiereFV": true
+    },
+    {
       "nombre": "Holaluz Clásica",
       "cPunta": 0.189,
       "cLlano": 0.189,
@@ -1173,25 +1194,25 @@
       "requiereFV": true
     },
     {
-      "nombre": "Bassols Hogar Solar 24 horas",
-      "cPunta": 0.193,
-      "cLlano": 0.193,
-      "cValle": 0.193,
-      "p1": 0.127,
-      "p2": 0.127,
-      "web": "https://bassolsenergia.com/es/monedero-solar/",
+      "nombre": "Bassols Hogar 24 horas",
+      "cPunta": 0.195,
+      "cLlano": 0.195,
+      "cValle": 0.195,
+      "p1": 0.099,
+      "p2": 0.099,
+      "web": "https://bassolsenergia.com/es/tarifas-de-luz/hogar-24-horas/",
       "tipo": "1P",
       "incluyeServiciosAjuste": true,
       "incluyeFinanciacionBonoSocial": false,
       "fv": {
-        "exc": 0.064,
-        "tipo": "SIMPLE + BV",
-        "tope": "ENERGIA",
-        "bv": true,
-        "reglaBV": "BV MES ANTERIOR",
+        "exc": 0.0,
+        "tipo": "NO COMPENSA",
+        "tope": "—",
+        "bv": false,
+        "reglaBV": "NO APLICA",
         "precioBV": 0.0
       },
-      "requiereFV": true
+      "requiereFV": false
     },
     {
       "nombre": "Iner Tranquilidad",
@@ -1231,27 +1252,6 @@
         "tope": "ENERGIA",
         "bv": true,
         "reglaBV": "BV MES ANTERIOR",
-        "precioBV": 0.0
-      },
-      "requiereFV": false
-    },
-    {
-      "nombre": "Bassols Hogar 24 horas",
-      "cPunta": 0.206,
-      "cLlano": 0.206,
-      "cValle": 0.206,
-      "p1": 0.099,
-      "p2": 0.099,
-      "web": "https://bassolsenergia.com/es/tarifas-de-luz/hogar-24-horas/",
-      "tipo": "1P",
-      "incluyeServiciosAjuste": true,
-      "incluyeFinanciacionBonoSocial": false,
-      "fv": {
-        "exc": 0.0,
-        "tipo": "NO COMPENSA",
-        "tope": "—",
-        "bv": false,
-        "reglaBV": "NO APLICA",
         "precioBV": 0.0
       },
       "requiereFV": false
@@ -2149,6 +2149,48 @@
       "requiereFV": false
     },
     {
+      "nombre": "Bassols Hogar Solar 3P",
+      "cPunta": 0.252,
+      "cLlano": 0.181,
+      "cValle": 0.148,
+      "p1": 0.122,
+      "p2": 0.094,
+      "web": "https://bassolsenergia.com/es/monedero-solar/",
+      "tipo": "3P",
+      "incluyeServiciosAjuste": true,
+      "incluyeFinanciacionBonoSocial": false,
+      "fv": {
+        "exc": 0.064,
+        "tipo": "SIMPLE + BV",
+        "tope": "ENERGIA",
+        "bv": true,
+        "reglaBV": "BV MES ANTERIOR",
+        "precioBV": 0.0
+      },
+      "requiereFV": true
+    },
+    {
+      "nombre": "Bassols Hogar Ahorro 3P",
+      "cPunta": 0.252,
+      "cLlano": 0.181,
+      "cValle": 0.148,
+      "p1": 0.122,
+      "p2": 0.094,
+      "web": "https://bassolsenergia.com/es/tarifas-de-luz/hogar-ahorro/",
+      "tipo": "3P",
+      "incluyeServiciosAjuste": true,
+      "incluyeFinanciacionBonoSocial": false,
+      "fv": {
+        "exc": 0.0,
+        "tipo": "NO COMPENSA",
+        "tope": "—",
+        "bv": false,
+        "reglaBV": "NO APLICA",
+        "precioBV": 0.0
+      },
+      "requiereFV": false
+    },
+    {
       "nombre": "Imagina Vehículo Eléctrico 3P",
       "cPunta": 0.253865,
       "cLlano": 0.1798,
@@ -2277,48 +2319,6 @@
       },
       "requiereFV": false,
       "maxConsumoAnual": 7000.0
-    },
-    {
-      "nombre": "Bassols Hogar Solar 3P",
-      "cPunta": 0.263,
-      "cLlano": 0.192,
-      "cValle": 0.158,
-      "p1": 0.122,
-      "p2": 0.094,
-      "web": "https://bassolsenergia.com/es/monedero-solar/",
-      "tipo": "3P",
-      "incluyeServiciosAjuste": true,
-      "incluyeFinanciacionBonoSocial": false,
-      "fv": {
-        "exc": 0.064,
-        "tipo": "SIMPLE + BV",
-        "tope": "ENERGIA",
-        "bv": true,
-        "reglaBV": "BV MES ANTERIOR",
-        "precioBV": 0.0
-      },
-      "requiereFV": true
-    },
-    {
-      "nombre": "Bassols Hogar Ahorro 3P",
-      "cPunta": 0.263,
-      "cLlano": 0.192,
-      "cValle": 0.158,
-      "p1": 0.122,
-      "p2": 0.094,
-      "web": "https://bassolsenergia.com/es/tarifas-de-luz/hogar-ahorro/",
-      "tipo": "3P",
-      "incluyeServiciosAjuste": true,
-      "incluyeFinanciacionBonoSocial": false,
-      "fv": {
-        "exc": 0.0,
-        "tipo": "NO COMPENSA",
-        "tope": "—",
-        "bv": false,
-        "reglaBV": "NO APLICA",
-        "precioBV": 0.0
-      },
-      "requiereFV": false
     },
     {
       "nombre": "Iner Solar 3P",
@@ -2622,5 +2622,5 @@
       "requiereFV": false
     }
   ],
-  "updatedAt": "2026-12-21T11:42:10.519Z"
+  "updatedAt": "2026-12-21T12:01:35.857Z"
 }
