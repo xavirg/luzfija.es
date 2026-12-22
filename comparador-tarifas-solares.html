@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <!-- CSP con hashes para JSON-LD inline; el script de deploy los recalcula al publicar. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'sha256-GDdiOWCegw0ObPOUX/uwtHr211aPXBwN/Cvawb5Q8qY=' 'sha256-HeJurbBK84t4X/fFRNa0BRm9LAjNtBTV2DVcLO7w30U=' 'sha256-vA8qqTFR6URNUvHU9YiCsmJVw4LMa7TcN8WKId8L/zI=' 'sha256-bWzcm6x+pvF9vqsHf0RFMhaOxoSxiHpXUAwPON0wbos='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://luzfija.goatcounter.com; connect-src 'self' https://luzfija.goatcounter.com https://datadis.es; worker-src 'self' blob:; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'sha256-GDdiOWCegw0ObPOUX/uwtHr211aPXBwN/Cvawb5Q8qY=' 'sha256-k/jMXDwSdhyEQDYuzkI+Ml1gHt4TeEzAfyM6PaktppU=' 'sha256-E8pOSx4EB9s/9ktHJU19UPMsriwWexIXpXCGZJbAYX8=' 'sha256-iET+Q63NgRTVOlWZLNaHaTllPn78oLN2lb8bAjeSK7M='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://luzfija.goatcounter.com; connect-src 'self' https://luzfija.goatcounter.com https://datadis.es; worker-src 'self' blob:; form-action 'self';">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark light"/>
 <meta name="description" content="Compara tarifas de luz con placas solares mes a mes: excedentes, tope de compensación y batería virtual con tu consumo real. Sin registro ni comisiones.">
@@ -23,21 +23,21 @@
        especulativo y cada recurso del head se pediria en serie. frame-guard se
        adelanta porque se descarga igualmente dentro de un iframe ajeno; el resto
        va detras de frame-guard para no descargarlo alli. Ver ARRANQUE-CARGA.md 4.8. -->
-  <link rel="preload" href="/js/frame-guard.js?v=20261222-134537" as="script">
-  <script src="/js/error-bootstrap.js?v=20261222-134537"></script>
-  <script src="/js/frame-guard.js?v=20261222-134537"></script>
-  <link rel="preload" href="/js/config.js?v=20261222-134537" as="script">
-  <link rel="preload" href="/js/theme.js?v=20261222-134537" as="script">
-  <link rel="preload" href="/styles.css?v=20261222-134537" as="style">
-  <link rel="preload" href="/pro.css?v=20261222-134537" as="style">
+  <link rel="preload" href="/js/frame-guard.js?v=20261222-145303" as="script">
+  <script src="/js/error-bootstrap.js?v=20261222-145303"></script>
+  <script src="/js/frame-guard.js?v=20261222-145303"></script>
+  <link rel="preload" href="/js/config.js?v=20261222-145303" as="script">
+  <link rel="preload" href="/js/theme.js?v=20261222-145303" as="script">
+  <link rel="preload" href="/styles.css?v=20261222-145303" as="style">
+  <link rel="preload" href="/pro.css?v=20261222-145303" as="style">
   <!-- desglose-factura.css solo se usa en un modal, pero la hoja es media="all" y bloquea el renderizado: no anade bytes antes del primer pintado, porque ya hacia falta para pintar. -->
-  <link rel="preload" href="/desglose-factura.css?v=20261222-134537" as="style">
-  <link rel="preload" href="/fonts.css?v=20261222-134537" as="style">
-  <link rel="preload" href="/bv-sim.css?v=20261222-134537" as="style">
-  <link rel="preload" href="/comparador-solar-mejorado.css?v=20261222-134537" as="style">
+  <link rel="preload" href="/desglose-factura.css?v=20261222-145303" as="style">
+  <link rel="preload" href="/fonts.css?v=20261222-145303" as="style">
+  <link rel="preload" href="/bv-sim.css?v=20261222-145303" as="style">
+  <link rel="preload" href="/comparador-solar-mejorado.css?v=20261222-145303" as="style">
   <link rel="preload" href="/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin media="(min-width: 769px)">
-  <script src="/js/config.js?v=20261222-134537"></script>
+  <script src="/js/config.js?v=20261222-145303"></script>
 
   <meta property="og:title" content="Comparador de Tarifas de Luz con Autoconsumo y Batería Virtual">
   <meta property="og:description" content="Compara tarifas de luz con placas solares mes a mes: excedentes, tope de compensación y batería virtual con tu consumo real. Sin registro ni comisiones.">
@@ -85,8 +85,7 @@
     "inLanguage": "es-ES",
     "browserRequirements": "Requires JavaScript. HTML5 compatible browser.",
     "softwareVersion": "2.0",
-    "datePublished": "2024-01-15",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-22",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -150,7 +149,7 @@
     },
     "description": "Suite gratuita para comparar tarifas de luz, estimar PVPC, analizar consumo horario y simular autoconsumo en España.",
     "email": "hola@luzfija.es",
-    "foundingDate": "2023",
+    "foundingDate": "2025",
     "sameAs": [
       "https://luzfija.es"
     ],
@@ -168,7 +167,7 @@
   }
   </script>
 
-  <script src="/js/theme.js?v=20261222-134537"></script>
+  <script src="/js/theme.js?v=20261222-145303"></script>
 
   <script type="application/ld+json">
   {
@@ -177,8 +176,7 @@
     "headline": "Cómo encontrar la mejor tarifa eléctrica con placas solares",
     "description": "Guía completa para usuarios de autoconsumo fotovoltaico: cómo comparar tarifas, calcular compensación de excedentes y maximizar el ahorro con batería virtual.",
     "image": "https://luzfija.es/og.png",
-    "datePublished": "2024-01-15T08:00:00+01:00",
-    "dateModified": "2026-12-20T15:30:00+01:00",
+    "dateModified": "2026-12-22T15:30:00+01:00",
     "author": {
       "@type": "Person",
       "name": "aLMaX",
@@ -202,14 +200,14 @@
   }
   </script>
 
-    <link rel="stylesheet" href="/styles.css?v=20261222-134537">
-    <link rel="stylesheet" href="/pro.css?v=20261222-134537">
+    <link rel="stylesheet" href="/styles.css?v=20261222-145303">
+    <link rel="stylesheet" href="/pro.css?v=20261222-145303">
   <!-- CSS del desglose (solo se usa al abrir el modal). Su preload va arriba, detras de frame-guard; la hoja media="all" sigue siendo render-blocking. -->
-  <link rel="stylesheet" href="/desglose-factura.css?v=20261222-134537" media="all">
+  <link rel="stylesheet" href="/desglose-factura.css?v=20261222-145303" media="all">
 
-  <link rel="stylesheet" href="/fonts.css?v=20261222-134537">
-  <link rel="stylesheet" href="/bv-sim.css?v=20261222-134537">
-  <link rel="stylesheet" href="/comparador-solar-mejorado.css?v=20261222-134537">
+  <link rel="stylesheet" href="/fonts.css?v=20261222-145303">
+  <link rel="stylesheet" href="/bv-sim.css?v=20261222-145303">
+  <link rel="stylesheet" href="/comparador-solar-mejorado.css?v=20261222-145303">
 
     <meta name="theme-color" content="#8B5CF6">
 </head>
@@ -743,19 +741,19 @@
             </div>
 
             <!-- ⚠️ ORDEN CRÍTICO: lf-csv-utils.js DEBE cargarse ANTES que bv-sim-monthly.js -->
-            <script src="/js/tracking.js?v=20261222-134537"></script>
-            <script src="/js/lf-config.js?v=20261222-134537"></script>
-            <script src="/js/lf-utils.js?v=20261222-134537"></script>
-            <script src="/js/lf-ssaa.js?v=20261222-134537"></script>
-            <script src="/js/lf-csv-utils.js?v=20261222-134537"></script>
-            <script src="/js/lf-csv-report.js?v=20261222-134537"></script>
-            <script src="/js/lf-surplus-prices.js?v=20261222-134537"></script>
-            <script src="/js/bv/bv-import.js?v=20261222-134537"></script>
-            <script src="/js/bv/bv-sim-monthly.js?v=20261222-134537"></script>
-            <script src="/js/bv/bv-ui-helpers.js?v=20261222-134537"></script>
-            <script src="/js/bv/bv-ui.js?v=20261222-134537"></script>
-            <script src="/js/lf-datadis.js?v=20261222-134537"></script>
-            <script src="/js/lf-sw-update.js?v=20261222-134537" defer></script>
-            <script src="/js/shell-lite.js?v=20261222-134537" defer></script>
-            <script src="/js/lf-esios-updates.js?v=20261222-134537" defer></script>
+            <script src="/js/tracking.js?v=20261222-145303"></script>
+            <script src="/js/lf-config.js?v=20261222-145303"></script>
+            <script src="/js/lf-utils.js?v=20261222-145303"></script>
+            <script src="/js/lf-ssaa.js?v=20261222-145303"></script>
+            <script src="/js/lf-csv-utils.js?v=20261222-145303"></script>
+            <script src="/js/lf-csv-report.js?v=20261222-145303"></script>
+            <script src="/js/lf-surplus-prices.js?v=20261222-145303"></script>
+            <script src="/js/bv/bv-import.js?v=20261222-145303"></script>
+            <script src="/js/bv/bv-sim-monthly.js?v=20261222-145303"></script>
+            <script src="/js/bv/bv-ui-helpers.js?v=20261222-145303"></script>
+            <script src="/js/bv/bv-ui.js?v=20261222-145303"></script>
+            <script src="/js/lf-datadis.js?v=20261222-145303"></script>
+            <script src="/js/lf-sw-update.js?v=20261222-145303" defer></script>
+            <script src="/js/shell-lite.js?v=20261222-145303" defer></script>
+            <script src="/js/lf-esios-updates.js?v=20261222-145303" defer></script>
           </body></html>
