@@ -9,7 +9,7 @@
 
 // IMPORTANTE: Al hacer deploy, actualiza CACHE_VERSION con la fecha/hora actual para forzar actualización.
 // Bump this on every deploy to force clients to pick up the latest precache.
-const CACHE_VERSION = "20261222-132600";
+const CACHE_VERSION = "20261222-134537";
 const CACHE_NAME = `luzfija-static-${CACHE_VERSION}`;
 // El build 20260620-051941 contenía un handler del simulador solar que podía
 // llamar `target.closest()` sobre un target no-Element. A diferencia de las
@@ -134,6 +134,7 @@ const ASSETS = [
   // Recursos base
   "manifest.webmanifest",
   "logo-512.png",
+  "icon-maskable-512.png",
   "icon-192.png",
   "og.png",
   "img/aecc-logo.svg",
